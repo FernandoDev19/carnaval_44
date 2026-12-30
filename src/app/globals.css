@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #e20613;
+  --font-sans: "Noto Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
